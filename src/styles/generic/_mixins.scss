@@ -1,0 +1,27 @@
+@use "variables" as *;
+
+// max-width (down)
+@mixin breakpoint-down($name) {
+  $size: map-get($breakpoints, $name);
+
+  @if $size {
+    @media (max-width: $size) {
+      @content;
+    }
+  } @else {
+    @error "No breakpoint named '#{$name}' found.";
+  }
+}
+
+// min-width (up)
+@mixin breakpoint-up($name) {
+  $size: map-get($breakpoints, $name);
+
+  @if $size {
+    @media (min-width: $size) {
+      @content;
+    }
+  } @else {
+    @error "No breakpoint named '#{$name}' found.";
+  }
+}
