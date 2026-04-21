@@ -1,5 +1,11 @@
+/**
+ * External dependencies
+ */
 import { useCounter } from "@/hooks/useCounter";
 
+/**
+ * Internal dependencies
+ */
 import CounterControls from "@/components/counter/counter-controls";
 
 function Counter() {

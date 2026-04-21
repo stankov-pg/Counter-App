@@ -1,0 +1,51 @@
+// ==========================================================================
+// Theme Toggle
+// ==========================================================================
+
+.theme-toggle {
+	position: fixed;
+	top: var(--spacing-md);
+	right: var(--spacing-md);
+	z-index: 1000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	padding: 0;
+	background-color: var(--c-card);
+	border: 2px solid var(--c-gray);
+	border-radius: 50%;
+	cursor: pointer;
+	transition: all var(--transition);
+	color: var(--c-accent);
+
+	&:hover {
+		background-color: var(--c-accent);
+		border-color: var(--c-accent);
+		color: var(--c-beige);
+		transform: rotate(15deg);
+	}
+
+	&:active {
+		transform: scale(0.95);
+	}
+}
+
+.icon {
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: opacity 0.3s ease, transform 0.3s ease;
+
+	&.fade-in {
+		opacity: 1;
+		transform: rotate(0deg) scale(1);
+	}
+
+	&.fade-out {
+		opacity: 0;
+		transform: rotate(-90deg) scale(0);
+	}
+}

@@ -1,5 +1,3 @@
-import { useCounter } from "@/hooks/useCounter";
-
 type CounterControlsProps = {
   auto: boolean;
   increment: () => void;

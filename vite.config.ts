@@ -19,10 +19,10 @@ export default defineConfig({
   css: {
     preprocessorOptions: {
       scss: {
-        // optional: automatically import variables/mixins in every SCSS file
         additionalData: `
           @import "@/styles/generic/variables";
           @import "@/styles/generic/mixins";
+          @import "@/styles/generic/reset";
         `,
       },
     },
